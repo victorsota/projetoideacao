@@ -1,0 +1,13 @@
+{
+  "name": "mercadinho-maria-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^31.7.7",
+    "sqlite3": "^5.1.7"
+  }
+}

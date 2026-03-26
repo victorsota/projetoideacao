@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Mercadinho Maria",
+    "slug": "mercadinho-maria",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#120515",
+    "android": {
+      "package": "com.projetoideacao.mercadinhomaria"
+    },
+    "plugins": [
+      "expo-sqlite"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
